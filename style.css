@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    text-align: center;
+}
+
+nav {
+    background: #ff4d4d;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 100px;
+    background: #ffe6e6;
+}
+
+.btn {
+    background: #ff4d4d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.food-item {
+    border: 1px solid gray;
+    padding: 20px;
+}
